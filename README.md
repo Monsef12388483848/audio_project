@@ -1,27 +1,25 @@
-# نظام تفاعلي لإنشاء ومعالجة الصوت الرقمي (المشروع الثاني)
+Interactive Digital Audio Creation & Processing System (Project 2)
 
-هذا التطبيق هو منصة تفاعلية لإنشاء الصوت الرقمي وتحريره وتحليله باستخدام لغة بايثون.
+This application is an interactive platform for creating, editing, and analyzing digital audio using Python.
 
-## المتطلبات التشغيلية
-- Python 3.x
-- المكتبات التالية: `numpy`, `matplotlib`, `sounddevice`, `scipy`, `soundfile`, `pydub`, `Pillow`
-- برنامج `ffmpeg` (لمعالجة ملفات mp3)
+Requirements
+Python 3.x
+The following libraries: numpy, matplotlib, sounddevice, scipy, soundfile, pydub, Pillow
+ffmpeg program (for processing mp3 files)
+How to Run
 
-## كيفية التشغيل
-قم بتشغيل الملف الرئيسي:
-```bash
+Run the main file:
+
 python3 main.py
-```
-
-## ميزات التطبيق
-1. **إدخال الصوت وتشغيله**: تسجيل مباشر أو استيراد ملفات.
-2. **تحرير الصوت**: قص، تقليم، وتكرار المقاطع.
-3. **المؤثرات الصوتية**:
-   - تأثير السنجاب (Chipmunk).
-   - التشويه (Distortion).
-   - التلاشي التدريجي (Fade In/Out).
-   - التحكم في شدة التأثير عبر شريط التمرير.
-4. **مزج متعدد المسارات**: دمج عدة مسارات في مخرج واحد.
-5. **عرض مرئي**: عرض شكل الموجة والمخطط الطيفي.
-6. **توليف صوتي**: إنشاء نغمات أساسية (Sine wave).
-7. **التصدير**: حفظ الملفات الصوتية والصور المرئية.
+Application Features
+Audio Input & Playback: Live recording or importing audio files.
+Audio Editing: Cutting, trimming, and looping audio segments.
+Audio Effects:
+Chipmunk effect.
+Distortion.
+Fade In/Out.
+Effect intensity control using a slider.
+Multi-Track Mixing: Combine multiple tracks into one output.
+Visualization: Display waveform and spectrogram.
+Audio Synthesis: Generate basic tones (Sine wave).
+Exporting: Save audio files and visual outputs.
